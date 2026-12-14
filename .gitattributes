@@ -1,0 +1,3 @@
+﻿# GitHub always attaches Source code zip/tar.gz to releases.
+# Keep those archives empty so nobody downloads project files from them.
+* export-ignore
